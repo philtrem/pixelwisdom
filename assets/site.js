@@ -143,9 +143,23 @@
       const slide = slides[activeSlide];
       const previousSlide = slides[normalizedIndex(activeSlide - 1)];
       const nextSlide = slides[normalizedIndex(activeSlide + 1)];
+      const thumbImg = slide.querySelector("img");
+      const slideWidth = slide.dataset.width || thumbImg?.getAttribute("width");
+      const slideHeight = slide.dataset.height || thumbImg?.getAttribute("height");
 
       galleryImage.src = slide.dataset.src;
       galleryImage.alt = slide.dataset.alt;
+      if (slideWidth) {
+        galleryImage.setAttribute("width", slideWidth);
+      } else {
+        galleryImage.removeAttribute("width");
+      }
+      if (slideHeight) {
+        galleryImage.setAttribute("height", slideHeight);
+      } else {
+        galleryImage.removeAttribute("height");
+      }
+
       galleryTitle.textContent = slide.dataset.title;
       galleryDescription.textContent = slide.dataset.description;
       galleryPosition.textContent = `${String(activeSlide + 1).padStart(2, "0")} / ${String(
@@ -269,10 +283,8 @@
 
   const messages = {
     name: "Please add your name.",
-    email: "Enter a valid work email address.",
-    company: "Add your company or role.",
-    timeline: "Choose the closest timing.",
-    message: "Tell me what needs to ship."
+    email: "Please enter a valid email address.",
+    message: "Please write a brief note about what you’re building."
   };
 
   const errorElementFor = (field) =>
@@ -302,10 +314,10 @@
 
   const friendlyServerError = (response, payload) => {
     if (response.status === 429) {
-      return "Too many briefs were sent from this connection. Please try again later.";
+      return "Too many notes were sent from this connection. Please try again later.";
     }
     if (response.status >= 500) {
-      return "The brief could not be delivered right now. Please try again in a moment.";
+      return "Your note could not be delivered right now. Please try again in a moment.";
     }
     if (payload?.error === "email is invalid") {
       return messages.email;
@@ -336,8 +348,8 @@
 
     const originalLabel = submitButton.textContent;
     submitButton.disabled = true;
-    submitButton.textContent = "Sending brief…";
-    setStatus("Sending your project brief…");
+    submitButton.textContent = "Sending note…";
+    setStatus("Sending your note…");
 
     try {
       const response = await fetch(contactForm.action, {
@@ -354,15 +366,12 @@
       contactForm.reset();
       fields.forEach((field) => renderFieldState(field, false));
       formStartedAt = Date.now();
-      setStatus(
-        "Project brief sent. Philippe will review it and reply directly if it is a fit.",
-        "success"
-      );
+      setStatus("Thanks—your note is in. I’ll review it and reply directly.", "success");
     } catch (error) {
       const message =
         error instanceof FormSubmissionError
           ? error.message
-          : "The brief could not reach Pixel Wisdom. Check your connection and try again.";
+          : "Your note could not reach Pixel Wisdom. Check your connection and try again.";
       setStatus(message, "error");
     } finally {
       submitButton.disabled = false;

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="og-title og-desc">
-  <title id="og-title">Pixel Wisdom — critical software, shipped</title>
-  <desc id="og-desc">Critical software, taken from hard problem to shipped product. Independent product engineering by Philippe Tremblay.</desc>
+  <title id="og-title">Pixel Wisdom — Philippe Tremblay</title>
+  <desc id="og-desc">Complex software, from first draft to production. Independent product engineering by Philippe Tremblay.</desc>
 
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
@@ -56,15 +56,15 @@
 
   <!-- Headline -->
   <g font-family="Onest, Avenir Next, Helvetica, sans-serif" font-size="61" font-weight="650" letter-spacing="-3.5">
-    <text x="68" y="262" fill="#101828">Critical software,</text>
-    <text x="68" y="334" fill="#101828">taken from hard problem</text>
+    <text x="68" y="262" fill="#101828">Complex software,</text>
+    <text x="68" y="334" fill="#101828">from first draft</text>
     <text x="68" y="406" fill="#101828">to</text>
-    <text x="132" y="406" fill="#155EEF">shipped product.</text>
+    <text x="132" y="406" fill="#155EEF">production.</text>
   </g>
-  <rect x="130" y="418" width="428" height="6" rx="3" fill="#53B1FD" fill-opacity="0.48" transform="rotate(-0.6 130 418)"/>
+  <rect x="130" y="418" width="295" height="6" rx="3" fill="#53B1FD" fill-opacity="0.48" transform="rotate(-0.6 130 418)"/>
 
   <text x="68" y="466" fill="#344054" font-family="Onest, Avenir Next, Helvetica, sans-serif" font-size="20" font-weight="500">
-    Complex web, desktop, data, integration, and AI products—end to end.
+    Web, desktop, mobile, data, and integration builds—end to end.
   </text>
 
   <g transform="translate(68 520)">
@@ -113,17 +113,17 @@
   <rect x="814" y="375" width="34" height="34" rx="10" fill="#155EEF" fill-opacity="0.13" stroke="#84ADFF" stroke-opacity="0.16"/>
   <text x="831" y="396" text-anchor="middle" fill="#B2CCFF" font-family="IBM Plex Mono, Menlo, monospace" font-size="8">01</text>
   <text x="862" y="389" fill="#F9FAFB" font-family="Onest, Avenir Next, Helvetica, sans-serif" font-size="14" font-weight="600">ARC Prize Foundation</text>
-  <text x="862" y="407" fill="#98A2B3" font-family="Onest, Avenir Next, Helvetica, sans-serif" font-size="10">Benchmark &amp; data interfaces</text>
+  <text x="862" y="407" fill="#98A2B3" font-family="Onest, Avenir Next, Helvetica, sans-serif" font-size="10">Benchmark &amp; evaluation UI</text>
 
   <line x1="812" y1="424" x2="1120" y2="424" stroke="#344054"/>
   <rect x="814" y="439" width="34" height="34" rx="10" fill="#0E9384" fill-opacity="0.12" stroke="#5FE9D0" stroke-opacity="0.14"/>
   <text x="831" y="460" text-anchor="middle" fill="#5FE9D0" font-family="IBM Plex Mono, Menlo, monospace" font-size="8">02</text>
-  <text x="862" y="453" fill="#F9FAFB" font-family="Onest, Avenir Next, Helvetica, sans-serif" font-size="14" font-weight="600">Snappy for macOS</text>
-  <text x="862" y="471" fill="#98A2B3" font-family="Onest, Avenir Next, Helvetica, sans-serif" font-size="10">Native search product</text>
+  <text x="862" y="453" fill="#F9FAFB" font-family="Onest, Avenir Next, Helvetica, sans-serif" font-size="14" font-weight="600">Zotero ↔ NotebookLM</text>
+  <text x="862" y="471" fill="#98A2B3" font-family="Onest, Avenir Next, Helvetica, sans-serif" font-size="10">Two-way research sync</text>
 
   <line x1="812" y1="488" x2="1120" y2="488" stroke="#344054"/>
   <rect x="814" y="503" width="34" height="34" rx="10" fill="#53B1FD" fill-opacity="0.1" stroke="#84CAFF" stroke-opacity="0.14"/>
   <text x="831" y="524" text-anchor="middle" fill="#84CAFF" font-family="IBM Plex Mono, Menlo, monospace" font-size="8">03</text>
-  <text x="862" y="517" fill="#F9FAFB" font-family="Onest, Avenir Next, Helvetica, sans-serif" font-size="14" font-weight="600">Storia AI workflow</text>
-  <text x="862" y="535" fill="#98A2B3" font-family="Onest, Avenir Next, Helvetica, sans-serif" font-size="10">Research systems integration</text>
+  <text x="862" y="517" fill="#F9FAFB" font-family="Onest, Avenir Next, Helvetica, sans-serif" font-size="14" font-weight="600">Okidone</text>
+  <text x="862" y="535" fill="#98A2B3" font-family="Onest, Avenir Next, Helvetica, sans-serif" font-size="10">macOS &amp; Android planner</text>
 </svg>
